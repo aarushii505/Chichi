@@ -3,7 +3,7 @@ import streamlit.components.v1 as components
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-st.set_page_config(page_title="For Chichi ♡", page_icon="💗", layout="centered")
+st.set_page_config(page_title="For Mokshi ♡", page_icon="💗", layout="centered")
 
 IST = ZoneInfo("Asia/Kolkata")
 UNLOCK_TIME = datetime(2026, 12, 8, 0, 0, 0, tzinfo=IST)
@@ -197,7 +197,7 @@ def go(n):
 
 # ---------- COUNTDOWN LOCK ----------
 if datetime.now(IST) < UNLOCK_TIME and not TEST_MODE:
-    st.markdown("<h1 style='text-align:center;'>Not yet, Chichi 👀🔒</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align:center;'>Not yet, Mokshi 👀🔒</h1>", unsafe_allow_html=True)
     st.markdown("<h3 style='text-align:center;'>Your surprise opens on 8 December 2026 at 12:00 AM 💗</h3>", unsafe_allow_html=True)
     components.html(COUNTDOWN.replace("__TARGET__", str(int(UNLOCK_TIME.timestamp() * 1000))), height=130)
     st.write("Come back when the clock hits zero 🎀")
